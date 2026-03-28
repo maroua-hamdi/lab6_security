@@ -16,7 +16,7 @@ Cette analyse permet d’identifier les vulnérabilités potentielles sans exéc
 
 ---
 
-## 🚀 Étapes réalisées
+##  Étapes réalisées
 
 ### 1. Lancement de MobSF
 
